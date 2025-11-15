@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">ContentProvider</string>
+    <string name="read_contects">Read Contects</string>
+    <string name="contect">Contect</string>
+</resources>

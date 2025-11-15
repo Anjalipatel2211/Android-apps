@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Registration form</string>
+    <string name="registration_details">Registration Details</string>
+    <string name="go_back_to_login">Go Back to Login</string>
+    <string name="register">Register</string>
+    <string name="enter_name">Enter Name</string>
+    <string name="enter_number">Enter Number</string>
+    <string name="enter_email">Enter Email</string>
+    <string name="enter_password">Enter Password</string>
+    <string name="male">Male</string>
+    <string name="female">Female</string>
+    <string name="Register">Register</string>
+    <string name="login_page">Login Page</string>
+    <string name="enter_username">Enter Username</string>
+    <string name="Enter_password">Enter Password</string>
+    <string name="login">Login</string>
+    <string name="Registerd">Register</string>
+</resources>

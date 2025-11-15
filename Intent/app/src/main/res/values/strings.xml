@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Intent</string>
+    <string name="act2">Activity2</string>
+    <string name="act3">Activity3</string>
+    <string name="hint">Enter name</string>
+    <string name="call">call</string>
+    <string name="callfriend">Call Friend</string>
+    <string name="openweb">Open Web</string>
+    <string name="map">Map</string>
+    <string name="msg">Msg</string>
+    <string name="surname">Surname</string>
+    <string name="back">Back</string>
+
+</resources>

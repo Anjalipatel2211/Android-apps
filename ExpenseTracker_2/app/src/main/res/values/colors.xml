@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="purple_500">#5E5578</color>
+    <color name="teal_700">#5D5477</color>
+
+    <color name="teal_main">#659687</color>
+    <color name="gold_accent">#CCAD48FF</color>
+
+    <color name="green">#4CAF50</color>
+    <color name="gradient_start">#34A853</color>
+    <color name="gradient_end">#FBBC05</color>
+    <color name="text_color_primary">#212121</color>
+    <color name="app_primary">#34A853</color>
+    <color name="app_secondary">#D32F2F</color>
+    <color name="app_link">#1976D2</color>
+
+</resources>

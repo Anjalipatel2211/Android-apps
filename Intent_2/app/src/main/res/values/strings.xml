@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Intent_two</string>
+    <string name="hint">Enter Name</string>
+    <string name="hint_name">Enter Name</string>
+    <string name="hint_phone">Enter Phone Number</string>
+    <string name="hint_web">Enter Url</string>
+    <string name="hint_location">Enter location</string>
+    <string name="happy">happy</string>
+    <string name="normal">normal</string>
+    <string name="sad">sad</string>
+    <string name="submit">submit</string>
+    <string name="showemoji">showemoji</string>
+    <string name="call">call</string>
+    <string name="web">web</string>
+    <string name="location">location</string>
+    <string name="titel">Contacts App</string>
+    <string name="btncon_create">CREATE NEW CONTACT</string>
+</resources>

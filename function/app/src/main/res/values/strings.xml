@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">function</string>
+    <string name="text">Connection</string>
+    <string name="wi_fi">Wi-Fi</string>
+    <string name="bluetooth">Bluetooth</string>
+    <string name="location">Location</string>
+</resources>

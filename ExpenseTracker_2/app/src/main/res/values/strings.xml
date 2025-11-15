@@ -1,0 +1,67 @@
+<resources>
+    <string name="app_name">ExpenseTracker</string>
+    <string name="add_new_expense">Add New Expense</string>
+    <string name="expense_title">Expense Title</string>
+    <string name="amount">Amount</string>
+    <string name="notes">Notes</string>
+    <string name="save_expense">Save Expense</string>
+    <string name="user_avatar">User Avatar</string>
+    <string name="change_avatar">Change Avatar</string>
+    <string name="full_name">Full Name</string>
+    <string name="currency_symbol">Currency Symbol (₹)</string>
+    <string name="email">Email</string>
+    <string name="save_settings">Save Settings</string>
+    <string name="expense_tracker">Expense Tracker</string>
+    <string name="total_budget">Total Budget</string>
+    <string name="total_spent">Total Spent</string>
+    <string name="_690_49">$690.49</string>
+    <string name="remaining">Remaining</string>
+    <string name="_709_51">$709.51</string>
+    <string name="add_expense">Add Expense</string>
+    <string name="expense_title_item">Expense Title</string>
+    <string name="category">Category</string>
+    <string name="_45_99">- $45.99</string>
+    <string name="_05_oct_2025">05 Oct 2025</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="expenses">Expenses</string>
+    <string name="settings">Settings</string>
+    <string name="total_fixed_costs">Total Fixed Costs</string>
+    <string name="total_fixed_costs_500">_500_00</string>
+    <string name="available_budget">Available Budget</string>
+
+    <!-- Your other strings... -->
+
+    <string-array name="categories_array">
+        <item>Food</item>
+        <item>Transport</item>
+        <item>Shopping</item>
+        <item>Entertainment</item>
+        <item>Bills</item>
+        <item>Others</item>
+    </string-array>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="current_spending">Current Spending</string>
+    <string name="financial_setup_step_2">Financial Setup</string>
+    <string name="monthly_budget_income">Monthly Budget / Income</string>
+    <string name="total_monthly_income">Total Monthly Income</string>
+    <string name="initial_fixed_monthly_cost_required">Initial Fixed Monthly Cost (Required)</string>
+    <string name="cost_name_e_g_rent_insurance">Cost Name (e.g., Rent, Insurance)</string>
+    <string name="set_amount">Amount</string>
+    <string name="payment_day_of_month_1_31">Payment Day of Month (1-31)</string>
+    <string name="save_and_continue_to_dashboard">Save and Continue to Dashboard</string>
+
+    <!-- ... existing strings ... -->
+    <string name="total_monthly_budget_label">Total Monthly Budget</string>
+    <string name="total_fixed_costs_label">Total Fixed Costs</string>
+    <string name="available_income_label">Available Income</string>
+    <string name="remaining_balance_label">Remaining Balance</string>
+
+    <!-- Placeholder strings (for design view) -->
+    <string name="_1400_00">₹ 0.00</string>
+    <string name="_500_00">₹ 0.00</string>
+    <string name="_900_00">₹ 0.00</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <!-- ... -->
+</resources>

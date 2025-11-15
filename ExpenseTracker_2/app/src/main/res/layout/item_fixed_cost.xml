@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_marginBottom="16dp"
+    android:background="@drawable/edittext_custom_background"
+    android:elevation="2dp">
+
+    <TextView
+        android:id="@+id/text_fixed_cost_number"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Fixed Cost 1"
+        android:textStyle="italic"
+        android:textColor="@color/black"
+        android:layout_marginBottom="8dp"/>
+
+    <EditText
+        android:id="@+id/input_fixed_cost_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Cost Name (e.g., Rent, Travel)"
+        android:inputType="textCapWords"
+        android:padding="10dp"
+        android:layout_marginBottom="8dp"
+        android:background="@android:drawable/edit_text"
+        tools:ignore="Autofill,TextContrastCheck" />
+
+    <EditText
+        android:id="@+id/input_fixed_cost_amount"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Amount"
+        android:inputType="numberDecimal"
+        android:padding="10dp"
+        android:layout_marginBottom="8dp"
+        android:background="@android:drawable/edit_text"
+        tools:ignore="Autofill,TextContrastCheck" />
+
+    <EditText
+        android:id="@+id/input_last_payment_date"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Last Payment Date (Tap to set)"
+        android:focusable="false"
+        android:clickable="true"
+        android:inputType="none"
+        android:padding="10dp"
+        android:layout_marginBottom="8dp"
+        android:background="@android:drawable/edit_text"
+        tools:ignore="Autofill,TextContrastCheck" />
+
+    <Button
+        android:id="@+id/btn_remove_cost"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Remove"
+        android:textSize="12sp"
+        android:layout_gravity="end"
+        android:backgroundTint="@color/app_secondary"
+        android:textColor="@color/white"
+        tools:ignore="SmallSp,VisualLintButtonSize" />
+
+</LinearLayout>

@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Calculator</string>
+    <string name="enter_the_value">Enter the Value</string>
+    <string name="number_1">1</string>
+    <string name="number_2">2</string>
+    <string name="number_3">3</string>
+    <string name="number_4">4</string>
+    <string name="number_5">5</string>
+    <string name="number_6">6</string>
+    <string name="number_7">7</string>
+    <string name="number_8">8</string>
+    <string name="number_9">9</string>
+    <string name="number_0">0</string>
+    <string name="A">+</string>
+    <string name="S">-</string>
+    <string name="M">*</string>
+    <string name="D">/</string>
+    <string name="dot">.</string>
+    <string name="ce">CE</string>
+    <string name="submit">Submit</string>
+    <string name="result">Result:</string>
+    <string name="_0">0</string>
+    <string name="textview">TextView</string>
+    <string name="nextpage">next page</string>
+
+
+</resources>

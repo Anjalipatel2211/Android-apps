@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">RegistretionForm</string>
+
+    <string name="username">Username</string>
+    <string name="tusername">User Name</string>
+    <string name="password">Password</string>
+    <string name="tpassword">Password</string>
+    <string name="btsing">sing up</string>
+    <string name="rname">Full Name</string>
+    <string name="remail">Email</string>
+    <string name="rphone">Phone Number</string>
+    <string name="rgender">Gender :</string>
+    <string name="rmale">Male</string>
+    <string name="rfemale">Female</string>
+    <string name="rother">Other</string>
+    <string name="rdob">Select Date of Birth</string>
+    <string name="rtdob">DOB: Not Selected</string>
+    <string name="rcourse">Select Course:</string>
+    <string name="rinterests">Interests:</string>
+    <string name="rcsports">Sports</string>
+    <string name="rcmusic">Music</string>
+    <string name="rcart">Art</string>
+    <string name="raddress">Address</string>
+    <string name="rupload_photo">Upload Photo</string>
+    <string name="rneed_hostel">Need Hostel?</string>
+    <string name="rmarks">Marks: 0%</string>
+    <string name="rate">Rate College:</string>
+    <string name="submit">Submit</string>
+    <string name="back">Back</string>
+</resources>

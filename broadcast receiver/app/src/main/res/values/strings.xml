@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">broadcast receiver</string>
+    <string name="plug_unplug_charger_to_see_status">Plug/Unplug Charger to see status</string>
+</resources>

@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".RegistrationActivity">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Full Name -->
+        <EditText
+            android:id="@+id/etName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/rname"
+            android:inputType="text"
+            android:minHeight="48dp"
+            android:textColorHint="#546E7A"
+            tools:ignore="Autofill,VisualLintTextFieldSize" />
+
+        <!-- Email -->
+        <EditText
+            android:id="@+id/etEmail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/remail"
+            android:inputType="textEmailAddress"
+            android:minHeight="48dp"
+            tools:ignore="Autofill,VisualLintTextFieldSize" />
+
+        <!-- Phone -->
+        <EditText
+            android:id="@+id/etPhone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/rphone"
+            android:inputType="phone"
+            android:minHeight="48dp"
+            android:textColorHint="#546E7A"
+            tools:ignore="Autofill,VisualLintTextFieldSize" />
+
+        <!-- Gender -->
+        <TextView
+            android:id="@+id/gender"
+            android:text="@string/rgender"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+        <RadioGroup
+            android:id="@+id/radioGender"
+            android:orientation="horizontal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/rbMale"
+                android:layout_width="76dp"
+                android:layout_height="wrap_content"
+                android:text="@string/rmale" />
+
+            <RadioButton
+                android:id="@+id/rbFemale"
+                android:layout_width="95dp"
+                android:layout_height="wrap_content"
+                android:text="@string/rfemale" />
+
+            <RadioButton
+                android:id="@+id/rbOther"
+                android:layout_width="81dp"
+                android:layout_height="wrap_content"
+                android:text="@string/rother" />
+        </RadioGroup>
+
+        <!-- Date of Birth -->
+        <Button
+            android:id="@+id/btnDOB"
+            android:text="@string/rdob"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <TextView
+            android:id="@+id/tvDOB"
+            android:text="@string/rtdob"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <!-- Course Selection (Spinner) -->
+        <TextView
+            android:text="@string/rcourse"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <Spinner
+            android:id="@+id/spinnerCourse"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            tools:ignore="TouchTargetSizeCheck" />
+
+        <!-- Interests (Checkbox) -->
+        <TextView
+            android:text="@string/rinterests"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <CheckBox
+            android:id="@+id/cbSports"
+            android:text="@string/rcsports"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <CheckBox
+            android:id="@+id/cbMusic"
+            android:text="@string/rcmusic"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <CheckBox
+            android:id="@+id/cbArt"
+            android:text="@string/rcart"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <!-- Address -->
+        <EditText
+            android:id="@+id/etAddress"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="top"
+            android:hint="@string/raddress"
+            android:inputType="textPostalAddress"
+            android:lines="3"
+            android:minHeight="48dp"
+            android:textColorHint="#546E7A"
+            tools:ignore="Autofill,VisualLintTextFieldSize" />
+
+        <!-- Upload Photo -->
+        <Button
+            android:id="@+id/btnUploadPhoto"
+            android:text="@string/rupload_photo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+        <ImageView
+            android:id="@+id/imgPhoto"
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:scaleType="centerCrop"
+            android:layout_marginTop="8dp"
+            android:background="#E0E0E0"
+            tools:ignore="ContentDescription" />
+
+        <!-- Hostel Required (Switch) -->
+        <TextView
+            android:text="@string/rneed_hostel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+        <Switch
+            android:id="@+id/switchHostel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            tools:ignore="UseSwitchCompatOrMaterialXml" />
+
+        <!-- Marks Percentage (SeekBar) -->
+        <TextView
+            android:id="@+id/tvMarks"
+            android:text="@string/rmarks"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+        <SeekBar
+            android:id="@+id/seekMarks"
+            android:max="100"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <!-- Rating -->
+        <TextView
+            android:text="@string/rate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+        <RatingBar
+            android:id="@+id/ratingBar"
+            android:numStars="5"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <!-- Submit Button -->
+        <Button
+            android:id="@+id/btnSubmit"
+            android:text="@string/submit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            tools:ignore="VisualLintButtonSize" />
+
+    </LinearLayout>
+</ScrollView>

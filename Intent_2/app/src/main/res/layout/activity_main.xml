@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#6841A9"
+    android:backgroundTint="#DDDFE7"
+    android:backgroundTintMode="screen"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <EditText
+        android:id="@+id/editName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/hint_name"
+        android:minHeight="48dp"
+        android:textColorHint="@color/black"
+        android:textColor="@color/black"
+        tools:ignore="Autofill,TextFields,VisualLintTextFieldSize" />
+
+    <EditText
+        android:id="@+id/editPhone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/hint_phone"
+        android:inputType="phone"
+        android:minHeight="48dp"
+        android:textColorHint="@color/black"
+        android:textColor="@color/black"
+        tools:ignore="Autofill,VisualLintTextFieldSize,DuplicateSpeakableTextCheck" />
+
+    <EditText
+        android:id="@+id/editWeb"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/hint_web"
+        android:inputType="textUri"
+        android:minHeight="48dp"
+        android:textColorHint="@color/black"
+        android:textColor="@color/black"
+        tools:ignore="Autofill,VisualLintTextFieldSize" />
+
+    <EditText
+        android:id="@+id/editLocation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/hint_location"
+        android:inputType="textLongMessage"
+        android:minHeight="48dp"
+        android:textColorHint="@color/black"
+        android:textColor="@color/black"
+        tools:ignore="Autofill,VisualLintTextFieldSize" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="105dp"
+        android:orientation="horizontal">
+
+
+        <ImageView
+            android:id="@+id/emojiHappy"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:contentDescription="@string/happy"
+            app:srcCompat="@drawable/emoji_happy"
+            tools:ignore="ContentDescription,ImageContrastCheck" />
+
+        <ImageView
+            android:id="@+id/emojiNeutral"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:contentDescription="@string/normal"
+            app:srcCompat="@drawable/emoji_normal"
+            tools:ignore="ContentDescription,ImageContrastCheck" />
+
+        <ImageView
+            android:id="@+id/emojiSad"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:contentDescription="@string/sad"
+            app:srcCompat="@drawable/emogi_sad"
+            tools:ignore="ContentDescription,ImageContrastCheck" />
+
+    </LinearLayout>
+
+<!--    <Button-->
+<!--        android:id="@+id/btnSubmit"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:background="#4CAF50"-->
+<!--        android:backgroundTint="#1BD3C4"-->
+<!--        android:backgroundTintMode="add"-->
+<!--        android:hapticFeedbackEnabled="false"-->
+<!--        android:text="@string/submit" />-->
+
+
+</LinearLayout>
